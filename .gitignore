@@ -1,0 +1,10 @@
+# Pizza topping build leftovers -- keep the repo to source only
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.output.txt
+.DS_Store
+Thumbs.db
+.venv/
